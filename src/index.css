@@ -1,0 +1,250 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+    overflow-x: hidden;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  html.dark body {
+    background-color: #111827;
+    color: #f3f4f6;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for studio panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background: #4b5563;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Scoped Gece Modu (Dark Gray & White/Light-Gray Text) for Studio Editor Drawer Controls */
+html.dark .studio-editor-surface {
+  background-color: #18181b;
+  color: #f4f4f5;
+  border-color: #27272a;
+}
+
+html.dark .studio-editor-surface .bg-white,
+html.dark .studio-editor-surface .bg-white\/80,
+html.dark .studio-editor-surface .bg-white\/95 {
+  background-color: #27272a;
+}
+
+html.dark .studio-editor-surface .bg-slate-50,
+html.dark .studio-editor-surface .bg-slate-50\/70,
+html.dark .studio-editor-surface .bg-slate-50\/80 {
+  background-color: #1f1f23;
+}
+
+html.dark .studio-editor-surface .bg-slate-100,
+html.dark .studio-editor-surface .bg-slate-200\/70 {
+  background-color: #27272a;
+}
+
+html.dark .studio-editor-surface .bg-blue-50,
+html.dark .studio-editor-surface .bg-blue-50\/60,
+html.dark .studio-editor-surface .bg-blue-50\/70 {
+  background-color: rgba(30, 58, 138, 0.28);
+}
+
+html.dark .studio-editor-surface .bg-indigo-50,
+html.dark .studio-editor-surface .bg-indigo-50\/60,
+html.dark .studio-editor-surface .bg-indigo-50\/70 {
+  background-color: rgba(49, 46, 129, 0.3);
+}
+
+html.dark .studio-editor-surface .bg-emerald-50,
+html.dark .studio-editor-surface .bg-emerald-50\/70 {
+  background-color: rgba(6, 78, 59, 0.32);
+}
+
+html.dark .studio-editor-surface .bg-orange-50,
+html.dark .studio-editor-surface .bg-orange-50\/70,
+html.dark .studio-editor-surface .bg-amber-50,
+html.dark .studio-editor-surface .bg-amber-50\/80 {
+  background-color: rgba(124, 45, 18, 0.28);
+}
+
+html.dark .studio-editor-surface .bg-purple-50,
+html.dark .studio-editor-surface .bg-violet-50 {
+  background-color: rgba(76, 29, 149, 0.28);
+}
+
+html.dark .studio-editor-surface .bg-red-50 {
+  background-color: rgba(127, 29, 29, 0.3);
+}
+
+html.dark .studio-editor-surface .text-slate-900,
+html.dark .studio-editor-surface .text-slate-800 {
+  color: #f4f4f5;
+}
+
+html.dark .studio-editor-surface .text-slate-700 {
+  color: #e4e4e7;
+}
+
+html.dark .studio-editor-surface .text-slate-600 {
+  color: #d4d4d8;
+}
+
+html.dark .studio-editor-surface .text-slate-500,
+html.dark .studio-editor-surface .text-slate-400 {
+  color: #a1a1aa;
+}
+
+html.dark .studio-editor-surface .text-blue-900,
+html.dark .studio-editor-surface .text-blue-800,
+html.dark .studio-editor-surface .text-blue-700 {
+  color: #93c5fd;
+}
+
+html.dark .studio-editor-surface .text-indigo-900,
+html.dark .studio-editor-surface .text-indigo-800,
+html.dark .studio-editor-surface .text-indigo-700 {
+  color: #a5b4fc;
+}
+
+html.dark .studio-editor-surface .text-emerald-900,
+html.dark .studio-editor-surface .text-emerald-800,
+html.dark .studio-editor-surface .text-emerald-700 {
+  color: #6ee7b7;
+}
+
+html.dark .studio-editor-surface .text-orange-900,
+html.dark .studio-editor-surface .text-orange-800,
+html.dark .studio-editor-surface .text-orange-700,
+html.dark .studio-editor-surface .text-amber-900,
+html.dark .studio-editor-surface .text-amber-800 {
+  color: #fdba74;
+}
+
+html.dark .studio-editor-surface .border-slate-100,
+html.dark .studio-editor-surface .border-slate-200,
+html.dark .studio-editor-surface .border-slate-300 {
+  border-color: #3f3f46;
+}
+
+html.dark .studio-editor-surface .border-blue-100,
+html.dark .studio-editor-surface .border-blue-200 {
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+html.dark .studio-editor-surface .border-indigo-200,
+html.dark .studio-editor-surface .border-emerald-200,
+html.dark .studio-editor-surface .border-orange-200,
+html.dark .studio-editor-surface .border-amber-200 {
+  border-color: rgba(161, 161, 170, 0.25);
+}
+
+html.dark .studio-editor-surface input,
+html.dark .studio-editor-surface textarea,
+html.dark .studio-editor-surface select {
+  background-color: #18181b;
+  color: #f4f4f5;
+  border-color: #3f3f46;
+}
+
+html.dark .studio-editor-surface input::placeholder,
+html.dark .studio-editor-surface textarea::placeholder {
+  color: #71717a;
+}
+
+html.dark .studio-editor-surface .hover\:bg-slate-50:hover,
+html.dark .studio-editor-surface .hover\:bg-slate-100:hover,
+html.dark .studio-editor-surface .hover\:bg-slate-200:hover {
+  background-color: #3f3f46;
+}
+
+html.dark .studio-editor-surface .hover\:text-slate-900:hover {
+  color: #ffffff;
+}
+
+/* Print / A4 PDF Export Rules */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 794px !important;
+    height: 1122px !important;
+    max-height: 1122px !important;
+    overflow: hidden !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-container,
+  .print-only-container > div,
+  .print-only-container > div > div {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 794px !important;
+    height: 1122px !important;
+    max-height: 1122px !important;
+    background: transparent !important;
+    overflow: hidden !important;
+    display: block !important;
+    transform: none !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+
+  .cv-a4-sheet {
+    width: 794px !important;
+    height: 1122px !important;
+    max-height: 1122px !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    transform: none !important;
+    border: none !important;
+    outline: none !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+}

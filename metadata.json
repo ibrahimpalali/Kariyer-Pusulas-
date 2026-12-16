@@ -1,0 +1,6 @@
+{
+  "name": "KariyerPusulası — Öğrenci CV Stüdyosu",
+  "description": "Öğrenciler ve yeni mezunlar için 24 hazır şablon, canlı görsel/metin özelleştirme ve yapay zeka destekli kariyer koçu içeren Türkçe/İngilizce CV oluşturma uygulaması.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
